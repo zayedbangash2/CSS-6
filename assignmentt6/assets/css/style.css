@@ -1,0 +1,239 @@
+/* using abstract for the whole page */
+*{
+  margin: 0px;
+  padding: 0px;
+}
+/* stylling of the body */
+body{
+  background-color: #133054;
+  color: #e5e7eb;
+  line-height: 1.6;
+  
+}
+/* LOGO STYLING */
+.logo{
+font-weight: 800;
+color: #38bdfa;
+font-size: 30px;
+
+}
+
+/* HEADER SECTION WITH ALIGNMENTS OF THE ITEMS */
+header{
+  display: flex;
+  justify-content: space-between ;
+  position: sticky;
+  border-bottom: 1px solid rgb(100, 92, 92);
+  padding: 18px 6%;
+z-index: 1000;
+
+}
+/* NAV BAR */
+.nav li{
+  text-decoration: none;
+list-style: none;
+display: flex;
+gap: 30px ;
+font-size: 20px;
+display: inline-block;
+
+}
+/* TEXT OF NAVBAR */
+nav a{
+  color: #cbd5e1 ;
+  text-decoration: none;
+  margin: 0 10px;
+}
+/* HOVERING OVER THE NAVBAR */
+nav a:hover{
+  color: rgb(2, 255, 255);
+}
+
+/* STYLIG OF THE PRODUCTS */
+/* STARTS HERE */
+.product-container{
+  display: grid;
+      grid-template-columns: repeat(3, 1fr); /* 3 columns */
+      grid-template-rows: repeat(2, 200px);  /* 2 rows */
+      gap: 20px;
+      padding: 20px;
+      color:#38bdfa;
+      font-size: 20px;
+     
+    }
+.product-box {
+      border: 1px solid #021b50;
+      padding: 20px;
+      background-color: #061b35;
+      text-align: center;
+      border-radius: 30px;      
+         height: 170px;
+    }
+    .product-box:hover{
+      color: #024767;
+     
+    }
+    .product-name{
+      font-size: 30px;
+      font-weight: bold;
+    }
+.price{
+color: #e5e7eb;
+}
+ .card-container{
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            align-items: center;
+        }
+        .card{
+         width: 300px;
+            background-color: #024767;
+            border: 2px solid #ddd;
+            border-radius: 10px;
+            padding: 15px;
+            text-align: center;
+color: #ffffff;
+        }
+        .shirts{
+          color: #38bdfa;
+        }
+        .shirts:hover{
+  color: rgb(2, 255, 255);;
+        }
+        .pants{
+           color: #38bdfa;
+        }
+        .pants:hover{
+         color: rgb(2, 255, 255);
+        }
+        
+        .shoes{
+           color: #38bdfa;
+          
+        }
+        .shoes:hover{
+          color:rgb(2, 255, 255);
+        }
+        .card{
+          height: 300px;
+        }
+/* ENDS HERE */
+
+
+/*  STYLING OF 4x3 TABLE*/
+
+        .table {
+      display: table;
+      width: 60%;
+      border-collapse: collapse;
+      margin: 20px auto;
+    }
+
+    .table-row {
+      display: table-row;
+    }
+
+    .headings {
+      display: table-row;
+      font-weight: bold;
+      background-color: #021b50;
+      font-size: 20px;
+          color: #38bdfa;
+    }
+    .headings:hover{
+                color: rgb(2, 255, 255);
+    }
+
+    .table-cell {
+      display: table-cell;
+      border: 1px solid  #38bdfa;
+      padding: 10px;
+      text-align: center;
+
+      font-size: 20px;
+    }
+   
+    .table-cells{
+      display: table-cell;
+      border: 1px solid #38bdfa;
+      padding: 10px;
+      text-align: center;
+      
+    }
+    /* ENDS HERE */
+
+.data-block{
+    display: inline-grid;
+    grid-template-columns: auto auto;
+    gap: 5px 15px;
+    
+    padding: 5px;
+   
+        border: 1px solid #38bdfa;
+         border-collapse: collapse;
+}
+
+
+
+    /* STYLIG OF 2x4 TABLE */
+    table{
+         
+        border-collapse: collapse;
+        width: 60%;
+         text-align: center;
+         margin: 20px auto;
+   text-align: center;
+         
+         
+    }
+
+   th,td{
+    border: 1px solid #38bdfa;
+    padding: 15px;
+    text-align: left;
+       text-align: center;
+ 
+   
+   }
+   th{
+      background-color: #021b50;
+       color: #38bdfa;
+          font-weight: bold;
+          font-size: 20px;
+   }
+     
+   th:hover{
+    color: rgb(2, 255, 255);
+   }
+/* ENDS HERE */
+
+
+
+/* TASK 8  */
+   .wrapper{
+    margin: 50px auto;
+    flex-wrap: wrap;
+   }
+ 
+   .box:hover{
+    color: rgb(0, 0, 0);
+   }
+   .wrapper{
+    display: contents;
+}
+
+.box{
+    width: 150px;
+    padding: 20px;
+    margin: 10px;
+    border: 1px solid black;
+    display: inline-block;
+    text-align: center;
+     background: #38bdfa;
+       border-radius: 10px ;
+          font-size: 20px;
+          
+                 
+}
+/* ENDS HERE */
